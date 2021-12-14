@@ -27,3 +27,7 @@ syntax: +selectcrypto [cryptocurrency]
 **get**<br>
 gives you 10 of your desired cryptocurrency<br>
 syntax: +get
+
+## What is the story of this bot?<br>
+This bot was originally made on the 29/11/2021<br>
+it was made as a school project, and to this day we have spent around 20 hours of work on this bot.
