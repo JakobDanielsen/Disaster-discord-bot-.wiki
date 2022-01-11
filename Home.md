@@ -28,6 +28,18 @@ syntax: +selectcrypto [cryptocurrency]
 gives you 10 of your desired cryptocurrency<br>
 syntax: +get
 
+**bet**<br>
+bet an amount of money<br>
+syntax: +get
+
+**kick**<br>
+kicks a user from the server <br>
+syntax: +kick [@user]
+
+**ban**<br>
+bans a user from the server<br>
+syntax: +ban [@user] [reason (in one word)]
+
 ## What is the story of this bot?<br>
 This bot was originally made on the 29/11/2021<br>
 it was made as a school project, and to this day we have spent around 20 hours of work on this bot.
